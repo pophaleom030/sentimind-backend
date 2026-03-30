@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+textblob
+emoji
+requests
+pydantic
